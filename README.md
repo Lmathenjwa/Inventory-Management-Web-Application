@@ -37,10 +37,9 @@ The application provides a centralised platform for managing material records, p
 
 ## Application Demonstration
 
-A PDF showcase containing screenshots and descriptions of the application's main features is provided in this repository.
+A PDF showcase containing screenshots and descriptions of the application's main features is available below.
 
-**[View Inventory Management Application Showcase (PDF)](Inventory_Management_Web_Application_Showcase.pdf)**
-
+View Inventory Management Application Showcase (PDF)
 ## Confidentiality Notice
 
 This application was developed for Toyota South Africa Motors and remains the property of the company. The application source code, database and underlying business systems are not publicly distributed.
